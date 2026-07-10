@@ -1,7 +1,7 @@
 {
-  "name": "Stromtarif-Cockpit",
-  "short_name": "Cockpit",
-  "description": "Simulationstool für Stromtarife: 15-Minuten-Lastgänge, Hebel (PV, Wärmepumpe, Boiler, Elektroheizung, Ladestation), skalierbar nach Objekttyp inkl. Grosskunde, mit Lastspitzen-Heatmap.",
+  "name": "WattFox — Stromtarif-Cockpit",
+  "short_name": "WattFox",
+  "description": "WattFox: Simulationstool für Stromtarife: 15-Minuten-Lastgänge, Hebel (PV, Wärmepumpe, Boiler, Elektroheizung, Ladestation), skalierbar nach Objekttyp inkl. Grosskunde, mit Lastspitzen-Heatmap.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

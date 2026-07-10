@@ -1,4 +1,4 @@
-STROMTARIF-COCKPIT — Robuste Standalone-Version
+WATTFOX — Stromtarif-Cockpit (Robuste Standalone-Version)
 ===================================================
 
 WAS IST ANDERS ALS VORHER?
